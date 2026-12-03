@@ -356,9 +356,9 @@ HCL                      1 repo              ░░░░░░░░░░░�
 🎮 Steam playtime leaderboard
 ```text
 ⚔️ Dota 2                           🕘 2321 hrs 22 mins
-🎮 HELLDIVERS™ 2                    🕘 1318 hrs 56 mins
+🎮 HELLDIVERS™ 2                    🕘 1321 hrs 29 mins
 🎮 Creeper World 4                  🕘 896 hrs 11 mins
-🎮 Overwatch®                       🕘 313 hrs 32 mins
+🎮 Overwatch®                       🕘 314 hrs 8 mins
 🌏 Sid Meier's Civilization V       🕘 226 hrs 21 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
