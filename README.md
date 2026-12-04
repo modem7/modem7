@@ -357,7 +357,7 @@ HCL                      1 repo              ░░░░░░░░░░░�
 ```text
 ⚔️ Dota 2                           🕘 2321 hrs 22 mins
 🎮 HELLDIVERS™ 2                    🕘 1321 hrs 29 mins
-🎮 Creeper World 4                  🕘 896 hrs 11 mins
+🎮 Creeper World 4                  🕘 896 hrs 23 mins
 🎮 Overwatch®                       🕘 314 hrs 8 mins
 🌏 Sid Meier's Civilization V       🕘 226 hrs 21 mins
 ```
