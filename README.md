@@ -358,7 +358,7 @@ HCL                      1 repo              ░░░░░░░░░░░�
 ⚔️ Dota 2                           🕘 2323 hrs 10 mins
 🎮 HELLDIVERS™ 2                    🕘 1327 hrs 12 mins
 🎮 Creeper World 4                  🕘 896 hrs 47 mins
-🎮 Overwatch®                       🕘 318 hrs 17 mins
+🎮 Overwatch®                       🕘 318 hrs 48 mins
 🌏 Sid Meier's Civilization V       🕘 226 hrs 21 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
