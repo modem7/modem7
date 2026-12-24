@@ -138,8 +138,6 @@ Two-node [Proxmox](https://www.proxmox.com) cluster backed by a dedicated Proxmo
 
 Everything is managed as code. Cloud-init templates are built with a [custom script](https://github.com/modem7/public_scripts/blob/master/Bash/Proxmox%20Scripts/Ubuntu%20Cloud%20Template/create-ubuntu-cloud-template.sh) (multi-backend storage detection, SHA256 image verification, reusable config profiles) and kept current by a [template update pipeline](https://github.com/modem7/public_scripts/blob/master/Bash/Proxmox%20Scripts/proxmox_template_update.sh) that patches source VMs concurrently via QEMU Guest Agent, handles reboots, then clones and converts to templates automatically. Containers get the same treatment with an [LXC creator](https://github.com/modem7/public_scripts/tree/master/Bash/Proxmox%20Scripts/LXC%20Template) that builds Ubuntu or Debian containers from reusable config profiles, with optional hardening and provisioning hooks, unattended runs, and conversion to a template.
 
-Network infrastructure managed with Terraform, services provisioned with Ansible.
-
 The lab is documented as code too, in a private repo. An inventory tool reads the live APIs (Proxmox, UniFi, Docker hosts through read-only socket proxies) and generates the topology diagrams and a disaster-recovery reference for the network, including redacted copies that are safe to share. On-demand health checks cover the CrowdSec blocklist, a workflow renders the docs to PDF with [tooling](https://github.com/modem7/tooling) and checks the layout, and the tool's environment file is SOPS-encrypted with age keys, so no secret sits in plaintext in the repo.
 
 **Storage, by the drive count:** 19 physical disks spread across the cluster, backup server, and NAS: 4 NVMe, 11 SATA SSD, 4 HDD.
