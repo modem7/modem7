@@ -375,11 +375,11 @@ HCL                      1 repo              ░░░░░░░░░░░�
 
 ### :writing_hand: Latest Wiki Posts :
 <!-- BLOG-POST-LIST:START -->
+- [A stateless Linux worker for Claude Code](https://www.modem7.com/books/homelab-notes/page/a-stateless-linux-worker-for-claude-code)
+- [Matter over Thread on UniFi: IPv6, VLANs and mDNS](https://www.modem7.com/books/homelab-notes/page/matter-over-thread-on-unifi-ipv6-vlans-and-mdns)
+- [When a CrowdSec ban goes missing from your blocklist mirror](https://www.modem7.com/books/homelab-notes/page/when-a-crowdsec-ban-goes-missing-from-your-blocklist-mirror)
+- [Project secrets with SOPS and age, without a server](https://www.modem7.com/books/homelab-notes/page/project-secrets-with-sops-and-age-without-a-server)
 - [The security review surprise](https://www.modem7.com/books/how-i-use-claude/page/the-security-review-surprise)
-- [The homelab that supports it all](https://www.modem7.com/books/how-i-use-claude/page/the-homelab-that-supports-it-all)
-- [How a handoff works](https://www.modem7.com/books/how-i-use-claude/page/how-a-handoff-works)
-- [How I like documents written](https://www.modem7.com/books/how-i-use-claude/page/how-i-like-documents-written)
-- [Where Claude got it wrong, and what I changed](https://www.modem7.com/books/how-i-use-claude/page/where-claude-got-it-wrong-and-what-i-changed)
 <!-- BLOG-POST-LIST:END -->
 
 ### :writing_hand: Personal Websites :
