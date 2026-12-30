@@ -375,11 +375,11 @@ HCL                      1 repo              ░░░░░░░░░░░�
 
 ### :writing_hand: Latest Wiki Posts :
 <!-- BLOG-POST-LIST:START -->
+- [Letting an AI inspect a UniFi network without letting it change it](https://www.modem7.com/books/homelab-notes/page/letting-an-ai-inspect-a-unifi-network-without-letting-it-change-it)
+- [Building Taskcrane: from my worker to a public tool](https://www.modem7.com/books/homelab-notes/page/building-taskcrane-from-my-worker-to-a-public-tool)
+- [&quot;It won&#39;t connect&quot;: finding where with why](https://www.modem7.com/books/homelab-notes/page/it-wont-connect-finding-where-with-why)
 - [Pentesting with pentest-lead](https://www.modem7.com/books/homelab-notes/page/pentesting-with-pentest-lead)
 - [A stateless Linux worker for Claude Code](https://www.modem7.com/books/homelab-notes/page/a-stateless-linux-worker-for-claude-code)
-- [Matter over Thread on UniFi: IPv6, VLANs and mDNS](https://www.modem7.com/books/homelab-notes/page/matter-over-thread-on-unifi-ipv6-vlans-and-mdns)
-- [When a CrowdSec ban goes missing from your blocklist mirror](https://www.modem7.com/books/homelab-notes/page/when-a-crowdsec-ban-goes-missing-from-your-blocklist-mirror)
-- [Project secrets with SOPS and age, without a server](https://www.modem7.com/books/homelab-notes/page/project-secrets-with-sops-and-age-without-a-server)
 <!-- BLOG-POST-LIST:END -->
 
 ### :writing_hand: Personal Websites :
